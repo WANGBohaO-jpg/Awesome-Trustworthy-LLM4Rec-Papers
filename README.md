@@ -37,6 +37,7 @@ How LLMs improve or weaken recommender resilience under attacks, noise, and dist
 - [Shilling attacks and fake reviews injection: Principles, models, and datasets](https://scholar.google.com/scholar?q=Shilling+attacks+and+fake+reviews+injection:+Principles,+models,+and+datasets) Nawara et al. | IEEE TCSS | 2024
 - [Retrieval-Augmented Purifier for Robust LLM-Empowered Recommendation](https://arxiv.org/abs/2504.02458) **RETURN**: Ning et al. | arXiv:2504.02458 | 2025
 - [SemanticShield: LLM-powered audits expose shilling attacks in recommender systems](https://scholar.google.com/scholar?q=SemanticShield:+LLM-powered+audits+expose+shilling+attacks+in+recommender+systems) Li et al. | ICASSP | 2026
+- [ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems](https://arxiv.org/abs/2611.40294) Hou et al. | arXiv:2611.40294 | 2026
 
 #### [Opportunity] LLM-enhanced data denoising
 
@@ -72,6 +73,7 @@ How LLMs improve or weaken recommender resilience under attacks, noise, and dist
 - [Poison-rag: Adversarial data poisoning attacks on retrieval-augmented generation in recommender systems](https://scholar.google.com/scholar?q=Poison-rag:+Adversarial+data+poisoning+attacks+on+retrieval-augmented+generation+in+recommender+systems) **Position-RAG**: Nazary et al. | ECIR | 2025
 - [VENOMREC: Cross-Modal Interactive Poisoning for Targeted Promotion in Multimodal LLM Recommender Systems](https://arxiv.org/abs/2602.06409) Guan et al. | arXiv:2602.06409 | 2026
 - [Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems](https://arxiv.org/abs/2604.23640) Zhao et al. | arXiv:2604.23640 | 2026
+- [C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems](https://arxiv.org/abs/2611.32780) Guan et al. | arXiv:2611.32780 | 2026
 
 #### [Challenge] Additional noise sources introduced by LLMs
 
@@ -114,6 +116,7 @@ How LLMs mitigate cold-start and popularity bias, while also introducing stereot
 - [Llm-esr: Large language models enhancement for long-tailed sequential recommendation](https://scholar.google.com/scholar?q=Llm-esr:+Large+language+models+enhancement+for+long-tailed+sequential+recommendation) Liu et al. | NeurIPS | 2024
 - [Large language models are zero-shot rankers for recommender systems](https://scholar.google.com/scholar?q=Large+language+models+are+zero-shot+rankers+for+recommender+systems) **LLMRank**: Hou et al. | ECIR | 2024
 - [Bridging Semantic Understanding and Popularity Bias with LLMs](https://arxiv.org/abs/2601.09478) **FairLRM**: Luo et al. | arXiv:2601.09478 | 2026
+- [From Head to Tail: LLM-Augmented Sequential Recommendation and Trade-off Optimization](https://arxiv.org/abs/2611.31052) Hande et al. | arXiv:2611.31052 | 2026
 
 #### [Challenge] Fine-tuning amplifies popularity bias in LLMs
 
@@ -160,6 +163,7 @@ How LLMs mitigate cold-start and popularity bias, while also introducing stereot
 - [Tapping the potential of large language models as recommender systems: A comprehensive framework and empirical analysis](https://scholar.google.com/scholar?q=Tapping+the+potential+of+large+language+models+as+recommender+systems:+A+comprehensive+framework+and+empirical+analysis) **LLMRec**: Xu et al. | ACM TKDD | 2025
 - [Towards Position-Robust Talent Recommendation via Large Language Models](https://arxiv.org/abs/2604.02200) **L3TR**: Du et al. | arXiv:2604.02200 | 2026
 - [Position Bias Undermines Preference Consistency in Listwise LLM-Based Reranking](https://arxiv.org/abs/2608.03091) Bito et al. | RecSys | 2026
+- [Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation](https://arxiv.org/abs/2611.39580) Wei et al. | arXiv:2611.39580 | 2026
 
 #### [Challenge] Other emerging biases
 
@@ -380,6 +384,7 @@ Privacy-aware personalization, user-centric privacy controls, and leakage risks 
 - [Exact and efficient unlearning for large language model-based recommendation](https://scholar.google.com/scholar?q=Exact+and+efficient+unlearning+for+large+language+model-based+recommendation) **APA**: Hu et al. | IEEE TKDE | 2025
 - [Towards efficient and effective unlearning of large language models for recommendation](https://scholar.google.com/scholar?q=Towards+efficient+and+effective+unlearning+of+large+language+models+for+recommendation) **E2URec**: Wang et al. | FCS | 2025
 - [Preserving privacy and utility in llm-based product recommendations](https://arxiv.org/abs/2505.00951) Khezresmaeilzadeh et al. | arXiv:2505.00951 | 2025
+- [CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation](https://arxiv.org/abs/2611.40811) Gwak et al. | arXiv:2611.40811 | 2026
 
 #### [Challenge] Data sparsity and personalized fine-tuning trade-offs
 
