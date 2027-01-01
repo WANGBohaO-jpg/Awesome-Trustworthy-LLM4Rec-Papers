@@ -56,6 +56,7 @@ How LLMs improve or weaken recommender resilience under attacks, noise, and dist
 - [Drdt: Dynamic reflection with divergent thinking for llm-based sequential recommendation](https://arxiv.org/abs/2312.11336) Wang et al. | arXiv:2312.11336 | 2023
 - [Enhancing Graph-based Recommendations with Majority-Voting LLM-Rerank Augmentation](https://arxiv.org/abs/2507.21563) **VoteGCL**: Nguyen et al. | arXiv:2507.21563 | 2025
 - [Lusifer: LLM-based user simulated feedback environment for online recommender systems](https://arxiv.org/abs/2405.13362) Ebrat et al. | arXiv:2405.13362 | 2024
+- [Can Large Language Models Learn to Infer Changing Latent States?](https://arxiv.org/abs/2612.48188) Li et al. | arXiv:2612.48188 | 2026
 
 #### [Challenge] Additional attack threats introduced by LLMs
 
@@ -72,6 +73,7 @@ How LLMs improve or weaken recommender resilience under attacks, noise, and dist
 - [Poison-rag: Adversarial data poisoning attacks on retrieval-augmented generation in recommender systems](https://scholar.google.com/scholar?q=Poison-rag:+Adversarial+data+poisoning+attacks+on+retrieval-augmented+generation+in+recommender+systems) **Position-RAG**: Nazary et al. | ECIR | 2025
 - [VENOMREC: Cross-Modal Interactive Poisoning for Targeted Promotion in Multimodal LLM Recommender Systems](https://arxiv.org/abs/2602.06409) Guan et al. | arXiv:2602.06409 | 2026
 - [Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems](https://arxiv.org/abs/2604.23640) Zhao et al. | arXiv:2604.23640 | 2026
+- [Domain-Specific Attacks are Necessary for Measuring Agent Robustness](https://arxiv.org/abs/2612.45896) Maali et al. | arXiv:2612.45896 | 2026
 
 #### [Challenge] Additional noise sources introduced by LLMs
 
@@ -203,6 +205,7 @@ User- and system-initiated steering of recommendation behavior, plus the limits 
 - [Breaking User-Centric Agency: A Tri-Party Framework for Agent-Based Recommendation](https://arxiv.org/abs/2603.10673) **TriRec**: Gong et al. | arXiv:2603.10673 | 2026
 - [Beyond Static Best-of-N: Bayesian List-wise Alignment for LLM-based Recommendation](https://arxiv.org/abs/2605.04559) **BLADE**: Chen et al. | arXiv:2605.04559 | 2026
 - [LLM-Assisted Reranking to Operationalize Nuanced Objectives in Recommender Systems](https://arxiv.org/abs/2606.02883) Ghasemian et al. | arXiv:2606.02883 | 2026
+- [WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems](https://arxiv.org/abs/2612.50459) Ma et al. | arXiv:2612.50459 | 2026
 
 #### [Challenge] Semantic ambiguity
 
